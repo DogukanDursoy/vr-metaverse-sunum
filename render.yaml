@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: vr-metaverse-sunum
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: ./
